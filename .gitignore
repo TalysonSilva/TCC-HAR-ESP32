@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine Learning
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.tflite
+
+# Modelos e datasets grandes
+datasets/
+dataset/
+data/raw/
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Ambientes virtuais Python
+**/env/
+**/venv/
+**/.venv/
+**/env_tcc/
+
+# Python
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
